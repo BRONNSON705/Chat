@@ -18,7 +18,7 @@
 ### 1. Клонируй репозиторий
 
 ```bash
-git clone <[твоя-ссылка-на-репозиторий](https://github.com/xenimini/XeniChat.Io)>
+git clone <[твоя-ссылка-на-репозиторий](https://github.com/BRONNSON705/Chat)>
 cd chat-app-socketio
 2. Установи зависимости
 Bashnpm install
